@@ -501,4 +501,26 @@ textarea{resize:vertical;min-height:110px}
   .hero-inner{padding-bottom:100px}
   .cta-row .btn{width:100%;justify-content:center}
   .topbar .wrap{justify-content:center}
+
+  /* Phone polish: the two-up quote grid on About must stack (its extra class beat the rule above) */
+  .q-grid.two{grid-template-columns:1fr}
+  .q{padding:24px}
+  /* tighter vertical rhythm between sections on phones */
+  section{padding:56px 0}
+  .statement .words{padding:40px 0}
+  /* footer: one column, link lists in two so nothing wraps mid-word, comfortable tap targets */
+  .footer{padding-top:48px}
+  .footer .top{grid-template-columns:1fr;gap:30px}
+  .footer .top>div:nth-child(2) ul,.footer .top>div:nth-child(4) ul{grid-template-columns:1fr 1fr;column-gap:20px}
+  .footer ul{gap:0}
+  .footer li{overflow-wrap:anywhere}
+  .footer li a{display:block;padding:10px 0}
+  .footer .top>div:nth-child(4) li{padding:10px 0}
+  .footer .bottom a{display:inline-block;padding:8px 0}
+  .breadcrumb a{display:inline-block;padding:8px 0}
+}
+/* very small phones (320–360px): never let the footer or quote cards exceed the screen */
+@media (max-width:380px){
+  .footer .top>div:nth-child(2) ul,.footer .top>div:nth-child(4) ul{grid-template-columns:1fr}
+  .q{padding:20px}
 }
